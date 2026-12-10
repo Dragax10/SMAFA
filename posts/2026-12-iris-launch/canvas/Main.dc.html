@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>IRIS · Direction A · Couverture</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#69ACDF}a:hover{color:#ffffff}
+</style>
+</helmet>
+<div style="width: 1080px; height: 1350px; box-sizing: border-box; position: relative; overflow: hidden; background: #1E3551; font-family: Montserrat, sans-serif; color: #ffffff">
+  <div aria-hidden="true" style="position: absolute; left: 770px; top: 320px; width: 0; height: 0">
+    <sc-for list="{{rays}}" as="ray" hint-placeholder-count="20">
+      <div style="{{ray.style}}"></div>
+    </sc-for>
+  </div>
+  <div style="position: absolute; inset: 0; box-sizing: border-box; padding: 80px; display: flex; flex-direction: column">
+    <img src="/_blob/ebeefaeb7dd8fec82cb940c36734ae80" alt="IRIS" style="width: 300px; height: auto; display: block">
+    <div style="margin-top: auto; margin-bottom: 64px; display: flex; flex-direction: column; gap: 28px">
+      <p style="margin: 0; font-size: 28px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #69ACDF">Nouvelle plateforme</p>
+      <h1 style="margin: 0; font-size: 84px; line-height: 1.02; font-weight: 900; letter-spacing: -0.01em; max-width: 900px">Et si l’assistance s’adaptait enfin aux besoins de <span style="color: #3C9FFF">chacun</span>&nbsp;?</h1>
+      <p style="margin: 0; font-size: 32px; line-height: 1.35; font-weight: 500; max-width: 760px; color: #E3E3E3">IRIS, la plateforme de souscription qui construit l’assistance module par module.</p>
+    </div>
+    <div style="display: flex; align-items: center; justify-content: flex-end; gap: 28px">
+      <p style="margin: 0; font-size: 22px; line-height: 1.35; font-weight: 500; text-align: right; color: #E3E3E3">Une plateforme<br>Africa First Assist</p>
+      <div style="width: 2px; height: 72px; background: #69ACDF"></div>
+      <div style="background: #ffffff; border-radius: 20px; padding: 20px 26px; display: flex">
+        <img src="/_blob/a1e2cef63c6b94c8b6ad432e9c0ac54e" alt="Africa First Assist" style="width: 190px; height: auto; display: block">
+      </div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#3C9FFF","options":["#3C9FFF","#69ACDF","#0075BC"]},"$preview":{"width":1080,"height":1350}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const accent = this.props.accent ?? '#3C9FFF';
+    const n = 20, L = 130, r1 = 110;
+    const filled = [0,1,2,3,5,6,8,9,10,12,13,15,16,18];
+    const rays = [];
+    for (let i = 0; i < n; i++) {
+      const on = filled.indexOf(i) >= 0;
+      const look = on ? 'background:' + accent + ';' : 'border:3px solid rgba(105,172,223,0.45);box-sizing:border-box;';
+      rays.push({ style: 'position:absolute;left:-21px;top:-' + L + 'px;width:42px;height:' + L + 'px;border-radius:21px;transform-origin:50% 100%;transform:rotate(' + (i * 360 / n) + 'deg) translateY(-' + r1 + 'px);' + look });
+    }
+    return { rays: rays, accent: accent };
+  }
+}
+</script>
+</body>
+</html>

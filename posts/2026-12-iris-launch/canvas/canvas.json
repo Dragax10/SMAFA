@@ -1,0 +1,17 @@
+{"v":3,"createdOnFiles":{"v":1,"at":"2026-12-10T08:46:33Z"},"title":"IRIS launch post: 3 directions","launch":{"view":"canvas"},"pages":[],
+"boards":{
+"Main.dc.html":{"x":0,"y":0,"w":1080,"h":1350,"title":"A · Cover"},
+"A2-Modulable.dc.html":{"x":1160,"y":0,"w":1080,"h":1350,"title":"A · Plus modulable"},
+"A3-Closing.dc.html":{"x":2320,"y":0,"w":1080,"h":1350,"title":"A · Closing"},
+"B1-Cover.dc.html":{"x":0,"y":1730,"w":1080,"h":1350,"title":"B · Cover"},
+"B2-Modulable.dc.html":{"x":1160,"y":1730,"w":1080,"h":1350,"title":"B · Plus modulable"},
+"B3-Closing.dc.html":{"x":2320,"y":1730,"w":1080,"h":1350,"title":"B · Closing"},
+"C1-Cover.dc.html":{"x":0,"y":3460,"w":1080,"h":1350,"title":"C · Cover"},
+"C2-Modulable.dc.html":{"x":1160,"y":3460,"w":1080,"h":1350,"title":"C · Plus modulable"},
+"C3-Closing.dc.html":{"x":2320,"y":3460,"w":1080,"h":1350,"title":"C · Closing"}},
+"order":["Main.dc.html","A2-Modulable.dc.html","A3-Closing.dc.html","B1-Cover.dc.html","B2-Modulable.dc.html","B3-Closing.dc.html","C1-Cover.dc.html","C2-Modulable.dc.html","C3-Closing.dc.html"],
+"notes":{
+"tA":{"x":0,"y":-260,"text":"A · Modules: the Iris burst, ray by ray","kind":"title1","maxW":3400},
+"tB":{"x":0,"y":1470,"text":"B · Des offres aux besoins: editorial, light","kind":"title1","maxW":3400},
+"tC":{"x":0,"y":3200,"text":"C · 4 × Plus: bold typographic list","kind":"title1","maxW":3400}},
+"designSystems":[]}
