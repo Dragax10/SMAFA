@@ -4,7 +4,7 @@ The idea: IRIS turns assistance from off-the-shelf offers into made-to-measure c
 
 | Slide | Object | Status |
 |---|---|---|
-| 01 Cover | Blue tape measure curling into a question mark | Draft for review |
+| 01 Cover | A centred question mark drawn by a blue tape measure, with the chrome case as its dot (v2, which fills the empty space v1 left) | Draft for review |
 | 02 Plus modulable | Three spools of thread at different heights | To do |
 | 03 Plus simple | A needle pulling one smooth thread | To do |
 | 04 Plus agile | Dressmaker's chalk or compass drawing a clear path | To do |
