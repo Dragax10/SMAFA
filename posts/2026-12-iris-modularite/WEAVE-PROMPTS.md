@@ -31,3 +31,9 @@ Pour garder la même pose : générez la femme d'abord, puis utilisez-la comme *
 - Résolution maximale / upscale x2 avant export.
 - Export PNG. Pas besoin de détourer : je m'occupe du fond.
 - Générez 3 à 4 variantes du personnage et gardez celle dont la main est la plus naturelle.
+
+## 5. Voyage — valise ouverte (ratio 1:1)
+Références à joindre : `assets/suitcase-raw.png` (même objet) + `assets/car-raw.png` (même matière).
+> The same cabin suitcase as the reference image, now lying on its back and wide open, the lid hinged open upward at about 100 degrees, three-quarter top view, slightly tilted as if floating. The whole object, including the inside of the shell and the inside of the lid, is made of the same glossy translucent blue glass-like plastic as the references, with a soft inner glow; the interior is empty and smooth, no fabric lining, no straps, no pockets; polished chrome handle, corners and spinner wheels, + verrou de style
+
+Négatif : fabric, lining, straps, zipper pockets, matte plastic, realistic leather, clothes inside
