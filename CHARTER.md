@@ -140,7 +140,7 @@ All of the brand book's campaign pieces follow the same layout:
 
 ## Open questions
 
-1. **IRIS:** the Figma Logos page also has an **IRIS** logo (a blue burst symbol). What is IRIS? A product, a partner, a sub-brand? Does it appear on AFA posts?
+1. ~~**IRIS**~~ **Answered:** Iris is AFA's platform that insurance agents use to sign up their clients. Iris is the product and Africa First Assist is the company behind it ("Iris by Africa First Assist"). Iris posts speak to two audiences: end clients (the general public) and insurance agents. *Still to define:* how the two logos sit together on a post, and whether Iris has its own colours (its symbol is a bright blue burst).
 2. **Logo version:** the brand book's main logo is the **stacked** version, with the symbol overlapping "AFRICA". The Figma logo is a **horizontal** version, with the wordmark beside the symbol. Is the horizontal one approved for social media? Could you add the stacked logo, and a white or reversed version, to Figma, ideally as SVG or as a high-resolution PNG?
 3. **Signature line:** the brand book's posters use "Saham Assistance expertise and knowledge to help you keep being everyday heroes". Is that still current, or is there a new tagline?
 4. **Languages and platforms:** which networks (LinkedIn, Instagram, Facebook…) and which languages?
