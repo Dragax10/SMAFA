@@ -17,3 +17,11 @@ opened on this repo can use them:
 - **strategy**: sets the goal and message of a post or campaign
 - **ops**: plans the content calendar and tracks status
 - **scribe** and **research**: meeting notes and audience research
+
+## Skills
+`.claude/skills/` holds the open-source **social-media-skills** pack (MIT, from
+github.com/blacktwist/social-media-skills). These skills handle **writing and strategy**:
+hooks, captions, carousels, content calendars, platform strategy and performance analysis.
+They don't do visual design. Visual rules live in `CHARTER.md`.
+Start with `social-media-context-sms`. It creates `.agents/social-media-context-sms.md`,
+which every other skill reads.
