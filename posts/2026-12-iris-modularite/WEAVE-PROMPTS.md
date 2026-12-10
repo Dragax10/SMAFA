@@ -22,7 +22,7 @@ Pour garder la même pose : générez la femme d'abord, puis utilisez-la comme *
 - **Santé** : `A soft rounded heart shape with a small embossed medical cross in the centre, three-quarter view, slightly tilted as if floating,` + verrou de style
 
 ## 4. Budget (ratio 1:1)
-> A single thick coin seen at a three-quarter angle, with fine graduation marks engraved around its rim like a precision dial, no currency symbol,` + verrou de style
+> A single thick coin seen at a three-quarter angle, with fine graduation marks engraved around its rim like a precision dial, no currency symbol, + verrou de style
 
 ## Négatif (si Weave le propose)
 > text, letters, logo, watermark, extra fingers, deformed hands, cluttered background, floor shadow, cartoon, low resolution
